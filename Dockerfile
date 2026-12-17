@@ -1,6 +1,6 @@
 
 FROM ghcr.io/zitadel/zitadel:latest
 
-EXPOSE 8080
+EXPOSE 10000
 
-CMD ["start-from-init", "--masterkeyFromEnv", "--tlsMode", "disabled"]
+CMD ["start-from-init", "--masterkeyFromEnv", "--tlsMode", "external"]
