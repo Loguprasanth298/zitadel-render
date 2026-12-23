@@ -1,5 +1,5 @@
 
-FROM ghcr.io/zitadel/zitadel:latest
+FROM ghcr.io/zitadel/zitadel:v4.23.2
 
 EXPOSE 8080
 
